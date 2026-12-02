@@ -1,60 +1,60 @@
 [
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-fri-data-inkl-airpods-4/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "Apple AirPods 4",
+        "image_url": "/images/oister/apple_airpods_4.webp",
         "provider": "Oister",
-        "type": "phone",
-        "price_without_subscription": 1160,
+        "type": "sound",
+        "price_without_subscription": 1560,
         "price_with_subscription": 0,
-        "min_cost_6_months": 1233,
-        "subscription_price_monthly": 189,
-        "discount_on_product": 1160,
-        "saved_at": "30-11-2026-17:37"
+        "min_cost_6_months": 1293,
+        "subscription_price_monthly": 199,
+        "discount_on_product": 1560,
+        "saved_at": "02-12-2026-00:39"
+    },
+    {
+        "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-fri-data-inkl-samsung-galaxy-buds4-pro/",
+        "product_name": "Galaxy Buds4 Pro",
+        "image_url": "/images/oister/galaxy_buds4_pro.webp",
+        "provider": "Oister",
+        "type": "sound",
+        "price_without_subscription": 2000,
+        "price_with_subscription": 0,
+        "min_cost_6_months": 1293,
+        "subscription_price_monthly": 199,
+        "discount_on_product": 2000,
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-fri-data-inkl-samsung-galaxy-a17/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "Samsung Galaxy A17",
+        "image_url": "/images/oister/samsung_galaxy_a17.webp",
         "provider": "Oister",
         "type": "phone",
         "price_without_subscription": 1990,
         "price_with_subscription": 0,
-        "min_cost_6_months": 1233,
-        "subscription_price_monthly": 189,
+        "min_cost_6_months": 1293,
+        "subscription_price_monthly": 199,
         "discount_on_product": 1990,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-fri-data-inkl-samsung-galaxy-tab-a11/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "Samsung Galaxy Tab A11",
+        "image_url": "/images/oister/samsung_galaxy_tab_a11.webp",
         "provider": "Oister",
-        "type": "phone",
+        "type": "tablet",
         "price_without_subscription": 1480,
         "price_with_subscription": 0,
-        "min_cost_6_months": 1233,
-        "subscription_price_monthly": 189,
+        "min_cost_6_months": 1293,
+        "subscription_price_monthly": 199,
         "discount_on_product": 1480,
-        "saved_at": "30-11-2026-17:37"
-    },
-    {
-        "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-fri-gb-data-inkl-Mova-e20s-pro-robotstoevsuger/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
-        "provider": "Oister",
-        "type": "phone",
-        "price_without_subscription": 1499,
-        "price_with_subscription": 0,
-        "min_cost_6_months": 1233,
-        "subscription_price_monthly": 189,
-        "discount_on_product": 1499,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-40-gb-inkl-jlab-jbuds-lux-anc-cloud-white/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "JLab JBuds Lux ANC",
+        "image_url": "/images/oister/jlab_jbuds_lux_anc.webp",
         "provider": "Oister",
         "type": "phone",
         "price_without_subscription": 799,
@@ -62,12 +62,12 @@
         "min_cost_6_months": 693,
         "subscription_price_monthly": 99,
         "discount_on_product": 799,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-40-gb-inkl-jlab-jbuds-lux-anc-graphite/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "JLab JBuds Lux ANC",
+        "image_url": "/images/oister/jlab_jbuds_lux_anc.webp",
         "provider": "Oister",
         "type": "phone",
         "price_without_subscription": 799,
@@ -75,12 +75,12 @@
         "min_cost_6_months": 693,
         "subscription_price_monthly": 99,
         "discount_on_product": 799,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-40-gb-inkl-jlab-jbuds-lux-anc-mauve/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "JLab JBuds Lux ANC",
+        "image_url": "/images/oister/jlab_jbuds_lux_anc.webp",
         "provider": "Oister",
         "type": "phone",
         "price_without_subscription": 799,
@@ -88,12 +88,12 @@
         "min_cost_6_months": 693,
         "subscription_price_monthly": 99,
         "discount_on_product": 799,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/oister-mobil-fri-tale-40-gb-inkl-jlab-jbuds-lux-anc-sage/",
-        "product_name": "Sidste chance!",
-        "image_url": "/images/oister/sidste_chance_.webp",
+        "product_name": "JLab JBuds Lux ANC",
+        "image_url": "/images/oister/jlab_jbuds_lux_anc.webp",
         "provider": "Oister",
         "type": "phone",
         "price_without_subscription": 799,
@@ -101,7 +101,7 @@
         "min_cost_6_months": 693,
         "subscription_price_monthly": 99,
         "discount_on_product": 799,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/urbanista/fri-tale-fri-gb-data-inkl-urbanista-phoenix-desert-rose/",
@@ -114,7 +114,7 @@
         "min_cost_6_months": 1293,
         "subscription_price_monthly": 199,
         "discount_on_product": 1280,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/urbanista/fri-tale-fri-gb-data-inkl-urbanista-phoenix-midnight-black/",
@@ -127,7 +127,7 @@
         "min_cost_6_months": 1293,
         "subscription_price_monthly": 199,
         "discount_on_product": 1280,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/urbanista/fri-tale-fri-gb-data-inkl-urbanista-malibu-desert-grey/",
@@ -140,7 +140,7 @@
         "min_cost_6_months": 1293,
         "subscription_price_monthly": 199,
         "discount_on_product": 1280,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     },
     {
         "link": "https://go.adt284.net/t/t?a=1666103641&as=2054240298&t=2&tk=1&url=https://www.oister.dk/mobilabonnement/tilbehor-til-abonnement/urbanista/fri-tale-fri-gb-data-inkl-urbanista-malibu-midnight-black/",
@@ -153,6 +153,6 @@
         "min_cost_6_months": 1293,
         "subscription_price_monthly": 199,
         "discount_on_product": 1280,
-        "saved_at": "30-11-2026-17:37"
+        "saved_at": "02-12-2026-00:39"
     }
 ]
