@@ -74,11 +74,6 @@
         "looked_up_at": "17-12-2026-12:13",
         "matcher_version": 11
     },
-    "Galaxy Z Fold8 Ultra": {
-        "market_price": 11856,
-        "looked_up_at": "17-12-2026-12:13",
-        "matcher_version": 11
-    },
     "Motorola G86 Power 256GB Dark Blue": {
         "market_price": null,
         "looked_up_at": "17-12-2026-12:13",
@@ -336,11 +331,6 @@
     },
     "Google Pixel 11 256GB Black": {
         "market_price": 5799,
-        "looked_up_at": "17-12-2026-12:13",
-        "matcher_version": 11
-    },
-    "Galaxy Z Fold8": {
-        "market_price": 10661,
         "looked_up_at": "17-12-2026-12:13",
         "matcher_version": 11
     },
@@ -1124,11 +1114,6 @@
         "looked_up_at": "17-12-2026-12:13",
         "matcher_version": 11
     },
-    "OnePlus 15 512GB": {
-        "market_price": 14924,
-        "looked_up_at": "17-12-2026-12:13",
-        "matcher_version": 11
-    },
     "Samsung Galaxy A36 5G 128GB": {
         "market_price": 2499,
         "looked_up_at": "17-12-2026-12:13",
@@ -1137,6 +1122,11 @@
     "Samsung Galaxy S25 128GB": {
         "market_price": 4433,
         "looked_up_at": "17-12-2026-12:13",
+        "matcher_version": 11
+    },
+    "Samsung Galaxy A26 5G 128GB": {
+        "market_price": 2271,
+        "looked_up_at": "19-12-2026-11:20",
         "matcher_version": 11
     }
 }
