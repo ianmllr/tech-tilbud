@@ -344,36 +344,6 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "iPad 11 A16 Wi-Fi Cellular 128GB Silver": {
-        "market_price": 5452,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "iPad Pro 13 M5 Wi-Fi Cellular 256GB Space Black": {
-        "market_price": 13999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "iPad Air 13 M4 Wi-Fi Cellular 128GB Space Grey": {
-        "market_price": 8499,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "iPad Pro 11 M5 Wi-Fi Cellular 256GB Space Black": {
-        "market_price": 11776,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "iPad Air 11 M4 Wi-Fi Cellular 128GB Space Grey": {
-        "market_price": 7145,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "iPad Pro 11 M4 Wi-Fi Cellular 256GB Space Black": {
-        "market_price": 10499,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Samsung Galaxy Tab A9 WiFi": {
         "market_price": 3313,
         "looked_up_at": "25-12-2026-12:56",
@@ -424,16 +394,6 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "Samsung Galaxy Buds4 Pro Sort": {
-        "market_price": 1389,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Samsung Galaxy Buds4 Hvid": {
-        "market_price": 903,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "iPhone 17e 256GB Black": {
         "market_price": 5498,
         "looked_up_at": "25-12-2026-12:56",
@@ -474,23 +434,8 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "Apple iPhone 17e 256GB Soft Pink": {
-        "market_price": 5498,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Apple iPhone 18 Pro 256GB Glacier": {
-        "market_price": 9999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Galaxy A17": {
         "market_price": 1299,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Wavell 3 Pro": {
-        "market_price": 719,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -501,11 +446,6 @@
     },
     "Find X9 Pro": {
         "market_price": 9309,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Wavell Junior Caribbean Blue": {
-        "market_price": null,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -529,16 +469,6 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "JBL Tune Buds 2 Hvid": {
-        "market_price": 499,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Motorola Edge 70 5G 512GB Bronze Green": {
-        "market_price": 2990,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "iPhone 18 Pro": {
         "market_price": 9999,
         "looked_up_at": "25-12-2026-12:56",
@@ -554,23 +484,8 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "Samsung Galaxy S26 256GB Cobalt violet": {
-        "market_price": 4999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Motorola Signature 512GB Carbon": {
-        "market_price": 7900,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Galaxy Buds4 Pro": {
         "market_price": 1389,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Apple iPhone 17 256 GB Black": {
-        "market_price": 7349,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -674,11 +589,6 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "Motorola G67 128GB Arctic seal": {
-        "market_price": 1649,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Samsung Galaxy A27 5G 128GB": {
         "market_price": 1999,
         "looked_up_at": "25-12-2026-12:56",
@@ -709,16 +619,6 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "OPPO Find X10 256GB Blue": {
-        "market_price": 9767,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Google Pixel 11 Pro 256GB Obsidian": {
-        "market_price": 6931,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Samsung Galaxy S25 Edge 256GB": {
         "market_price": 5230,
         "looked_up_at": "25-12-2026-12:56",
@@ -726,11 +626,6 @@
     },
     "Find X10": {
         "market_price": 9767,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "TCL Tab A1 128GB WiFi Space Blue": {
-        "market_price": null,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -749,38 +644,13 @@
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "JBL Soundgear Clips Hvid": {
-        "market_price": 999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Samsung Galaxy Tab S12 Ultra WiFi 256GB Gray": {
-        "market_price": 10128,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Apple AirPods 5 with Wireless Charging Case": {
-        "market_price": null,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Samsung Galaxy Tab S11 128GB": {
         "market_price": 5777,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
-    "JBL Tune 660NC": {
-        "market_price": 799,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
     "Apple AirPods 5": {
         "market_price": 999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Apple AirPods Max 2 Midnight": {
-        "market_price": 4058,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -795,303 +665,298 @@
         "matcher_version": 11
     },
     "Garmin Vivoactive 6 Lunar Gold": {
-        "market_price": 1779,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 1499,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy S25 FE": {
-        "market_price": 4071,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 4156,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Fitbit Air": {
         "market_price": 289,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy A57": {
-        "market_price": 3029,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 2996,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 17e": {
-        "market_price": 6198,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 5498,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Pixel 11 Pro XL": {
-        "market_price": 8667,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 8539,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "iPad Air 11 (2025) 128GB": {
-        "market_price": 5800,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 5545,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu 4 Silver": {
-        "market_price": 3040,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 2899,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Fenix 8 Slate Grey": {
         "market_price": 179,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 17": {
         "market_price": 7349,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "OPPO A5 Pro": {
         "market_price": null,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu 4 Lunar Gold": {
-        "market_price": 3040,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 2899,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "OPPO Find X10 Pro Max": {
-        "market_price": 12899,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 12903,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Pixel 9 Pro Fold": {
-        "market_price": 13310,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 6339,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 15 Pro Max": {
-        "market_price": 6655,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 6209,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Watch9": {
         "market_price": 1974,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch Ultra 4 GPS + Cellular": {
-        "market_price": 6999,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 6599,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu X1 Slate": {
-        "market_price": 4290,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3299,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 17 Pro": {
         "market_price": 9399,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Pixel 10 Pro": {
         "market_price": 5397,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Motorola Moto G77": {
-        "market_price": 1999,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 1848,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu 4 Slate": {
-        "market_price": 3187,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 2899,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy S26": {
         "market_price": 4999,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Motorola Edge 70 Fusion Power": {
-        "market_price": null,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 6371,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Watch Ultra2": {
-        "market_price": 3538,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3901,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Z Fold7": {
         "market_price": 9561,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone Duo": {
         "market_price": 17990,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 16": {
-        "market_price": 6051,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 6052,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch Series 12 GPS + Cellular": {
-        "market_price": 4470,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 4463,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy A17": {
-        "market_price": 1462,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 1299,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "OPPO Find X9 Pro": {
         "market_price": 9309,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Pixel 10a": {
-        "market_price": 2799,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3399,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone Air": {
-        "market_price": 7133,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 7190,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Motorola Signature 27": {
-        "market_price": 14490,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 13319,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Fenix 9": {
         "market_price": 7489,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch Ultra 3": {
         "market_price": 5788,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu X1 Moss": {
-        "market_price": 4290,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3299,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 16e": {
-        "market_price": 4999,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 4666,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPad 11\" (11. gen.) Wi-Fi + 5G": {
         "market_price": null,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 18 Pro": {
-        "market_price": 10598,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 9999,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch SE 3": {
-        "market_price": 2857,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 1549,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Tab S11": {
-        "market_price": 5777,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 5854,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "OPPO Find X10": {
-        "market_price": 9804,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 9813,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Vivoactive 6 Slate": {
-        "market_price": 1779,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 1499,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Fenix 9 Pro – inReach": {
         "market_price": 8919,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Google Pixel Watch 5": {
         "market_price": 2952,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Motorola Signature": {
-        "market_price": 14490,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 13319,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch Series 11": {
-        "market_price": null,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3350,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Motorola Moto G86 Power": {
-        "market_price": 3454,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 4670,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Tab S12 Ultra 5G": {
-        "market_price": 9938,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 10022,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "TCL Kids Watch": {
         "market_price": 960,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 17 Pro Max": {
-        "market_price": 10247,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 10091,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Fenix 8 Silver": {
         "market_price": 9299,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin Venu X1 Soft Gold": {
-        "market_price": 4158,
-        "looked_up_at": "22-12-2026-13:16",
+        "market_price": 3299,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Tab A11+ 5G": {
         "market_price": 1964,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Samsung Galaxy Z Fold8 Ultra": {
         "market_price": 11856,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPad 11\" (11. gen.) Wi-Fi": {
         "market_price": null,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Garmin CIRQA Smart Band": {
         "market_price": 1299,
-        "looked_up_at": "22-12-2026-13:16",
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple iPhone 18 Pro Max": {
-        "market_price": 11999,
-        "looked_up_at": "22-12-2026-13:16",
-        "matcher_version": 11
-    },
-    "JBL Tune 770NC Sort": {
-        "market_price": 999,
-        "looked_up_at": "23-12-2026-13:16",
+        "market_price": 11299,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     },
     "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Translucent Black Ocean Band med abonnement": {
@@ -1111,11 +976,6 @@
     },
     "JBL Tune Buds 2 med abonnement - Hvid": {
         "market_price": 499,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Wavell 4 Plus": {
-        "market_price": 595,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -1151,11 +1011,6 @@
     },
     "Beyerdynamic Aventho 100 Black med abonnement": {
         "market_price": 999,
-        "looked_up_at": "25-12-2026-12:56",
-        "matcher_version": 11
-    },
-    "Apple AirPods Max - Midnight": {
-        "market_price": 3902,
         "looked_up_at": "25-12-2026-12:56",
         "matcher_version": 11
     },
@@ -1772,6 +1627,31 @@
     "JBL BOOMBOX3 - Sort med abonnement": {
         "market_price": 3755,
         "looked_up_at": "25-12-2026-12:56",
+        "matcher_version": 11
+    },
+    "JBL Partybox Club 120": {
+        "market_price": 1999,
+        "looked_up_at": "26-12-2026-12:13",
+        "matcher_version": 11
+    },
+    "Sonos Roam 2 Sort": {
+        "market_price": 1479,
+        "looked_up_at": "26-12-2026-12:13",
+        "matcher_version": 11
+    },
+    "Sonos Era 100 SL Hvid": {
+        "market_price": 1498,
+        "looked_up_at": "26-12-2026-12:13",
+        "matcher_version": 11
+    },
+    "Samsung Z Fold 8 Ultra Magnet Cover Grå": {
+        "market_price": 136,
+        "looked_up_at": "26-12-2026-12:13",
+        "matcher_version": 11
+    },
+    "JBL BOOMBOX3 Sort": {
+        "market_price": 3731,
+        "looked_up_at": "26-12-2026-12:13",
         "matcher_version": 11
     }
 }
