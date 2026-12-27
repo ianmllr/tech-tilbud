@@ -1,31 +1,17 @@
 [
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s26",
-        "product_name": "Samsung Galaxy S26",
-        "image_url": "/images/yousee/samsung_galaxy_s26.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s25",
+        "product_name": "Samsung Galaxy S25",
+        "image_url": "/images/yousee/samsung_galaxy_s25.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 8799,
-        "price_with_subscription": 2999,
-        "discount_on_product": 5800,
-        "min_cost_6_months": 4313,
+        "price_without_subscription": 6999,
+        "price_with_subscription": 2399,
+        "discount_on_product": 4600,
+        "min_cost_6_months": 3713,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/samsung-galaxy-a57",
-        "product_name": "Samsung Galaxy A57",
-        "image_url": "/images/yousee/samsung_galaxy_a57.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 4499,
-        "price_with_subscription": 999,
-        "discount_on_product": 3500,
-        "min_cost_6_months": 2313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17e",
@@ -35,25 +21,39 @@
         "type": "phone",
         "data_gb": "",
         "price_without_subscription": 6499,
-        "price_with_subscription": 5199,
-        "discount_on_product": 1300,
-        "min_cost_6_months": 6513,
+        "price_with_subscription": 4999,
+        "discount_on_product": 1500,
+        "min_cost_6_months": 6313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-a17",
-        "product_name": "Samsung Galaxy A17",
-        "image_url": "/images/yousee/samsung_galaxy_a17.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17",
+        "product_name": "Apple iPhone 17",
+        "image_url": "/images/yousee/apple_iphone_17.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 2399,
-        "price_with_subscription": 99,
-        "discount_on_product": 2300,
-        "min_cost_6_months": 1413,
+        "price_without_subscription": 8499,
+        "price_with_subscription": 6799,
+        "discount_on_product": 1700,
+        "min_cost_6_months": 8113,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s26-ultra",
+        "product_name": "Samsung Galaxy S26 Ultra",
+        "image_url": "/images/yousee/samsung_galaxy_s26_ultra.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 12299,
+        "price_with_subscription": 5999,
+        "discount_on_product": 6300,
+        "min_cost_6_months": 7313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/iphone-18-pro",
@@ -63,123 +63,25 @@
         "type": "phone",
         "data_gb": "",
         "price_without_subscription": 10999,
-        "price_with_subscription": 9299,
-        "discount_on_product": 1700,
-        "min_cost_6_months": 10613,
+        "price_with_subscription": 8999,
+        "discount_on_product": 2000,
+        "min_cost_6_months": 10313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/motorola-moto-g86-power",
-        "product_name": "Motorola Moto G86 Power",
-        "image_url": "/images/yousee/motorola_moto_g86_power.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/apple/iphone-18-pro-max",
+        "product_name": "Apple iPhone 18 Pro Max",
+        "image_url": "/images/yousee/apple_iphone_18_pro_max.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 2799,
-        "price_with_subscription": 199,
-        "discount_on_product": 2600,
-        "min_cost_6_months": 1513,
+        "price_without_subscription": 12299,
+        "price_with_subscription": 10199,
+        "discount_on_product": 2100,
+        "min_cost_6_months": 11513,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/oppo/a5-pro",
-        "product_name": "OPPO A5 Pro",
-        "image_url": "/images/yousee/oppo_a5_pro.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 1899,
-        "price_with_subscription": 399,
-        "discount_on_product": 1500,
-        "min_cost_6_months": 1713,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/oppo/find-x9-pro",
-        "product_name": "OPPO Find X9 Pro",
-        "image_url": "/images/yousee/oppo_find_x9_pro.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 9999,
-        "price_with_subscription": 6999,
-        "discount_on_product": 3000,
-        "min_cost_6_months": 8313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-10a",
-        "product_name": "Google Pixel 10a",
-        "image_url": "/images/yousee/google_pixel_10a.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 5099,
-        "price_with_subscription": 2499,
-        "discount_on_product": 2600,
-        "min_cost_6_months": 3813,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s25-fe",
-        "product_name": "Samsung Galaxy S25 FE",
-        "image_url": "/images/yousee/samsung_galaxy_s25_fe.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 5999,
-        "price_with_subscription": 1499,
-        "discount_on_product": 4500,
-        "min_cost_6_months": 2813,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/edge-70-fusion-power",
-        "product_name": "Motorola Edge 70 Fusion Power",
-        "image_url": "/images/yousee/motorola_edge_70_fusion_power.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 3399,
-        "price_with_subscription": 1599,
-        "discount_on_product": 1800,
-        "min_cost_6_months": 2913,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-z-fold8-ultra",
-        "product_name": "Samsung Galaxy Z Fold8 Ultra",
-        "image_url": "/images/yousee/samsung_galaxy_z_fold8_ultra.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 17499,
-        "price_with_subscription": 9999,
-        "discount_on_product": 7500,
-        "min_cost_6_months": 11313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-11-pro-xl",
-        "product_name": "Google Pixel 11 Pro XL",
-        "image_url": "/images/yousee/google_pixel_11_pro_xl.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 10899,
-        "price_with_subscription": 5999,
-        "discount_on_product": 4900,
-        "min_cost_6_months": 7313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/motorola/motorola-moto-g77",
@@ -193,91 +95,49 @@
         "discount_on_product": 2100,
         "min_cost_6_months": 1613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/signature-27",
-        "product_name": "Motorola Signature 27",
-        "image_url": "/images/yousee/motorola_signature_27.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/edge-70-fusion-power",
+        "product_name": "Motorola Edge 70 Fusion Power",
+        "image_url": "/images/yousee/motorola_edge_70_fusion_power.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 14499,
-        "price_with_subscription": 9499,
-        "discount_on_product": 5000,
-        "min_cost_6_months": 10813,
+        "price_without_subscription": 3399,
+        "price_with_subscription": 999,
+        "discount_on_product": 2400,
+        "min_cost_6_months": 2313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/signature-pantone",
-        "product_name": "Motorola Signature",
-        "image_url": "/images/yousee/motorola_signature.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/oppo/a5-pro",
+        "product_name": "OPPO A5 Pro",
+        "image_url": "/images/yousee/oppo_a5_pro.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 7999,
-        "price_with_subscription": 4499,
-        "discount_on_product": 3500,
-        "min_cost_6_months": 5813,
+        "price_without_subscription": 1899,
+        "price_with_subscription": 399,
+        "discount_on_product": 1500,
+        "min_cost_6_months": 1713,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/apple/iphone-18-pro-max",
-        "product_name": "Apple iPhone 18 Pro Max",
-        "image_url": "/images/yousee/apple_iphone_18_pro_max.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-a17",
+        "product_name": "Samsung Galaxy A17",
+        "image_url": "/images/yousee/samsung_galaxy_a17.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 12299,
-        "price_with_subscription": 10699,
-        "discount_on_product": 1600,
-        "min_cost_6_months": 12013,
+        "price_without_subscription": 2399,
+        "price_with_subscription": 999,
+        "discount_on_product": 1400,
+        "min_cost_6_months": 2313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17",
-        "product_name": "Apple iPhone 17",
-        "image_url": "/images/yousee/apple_iphone_17.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 8499,
-        "price_with_subscription": 6799,
-        "discount_on_product": 1700,
-        "min_cost_6_months": 8593,
-        "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17-pro",
-        "product_name": "Apple iPhone 17 Pro",
-        "image_url": "/images/yousee/apple_iphone_17_pro.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 9999,
-        "price_with_subscription": 7999,
-        "discount_on_product": 2000,
-        "min_cost_6_months": 9313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/mobiltelefoner/apple/iphone-duo",
-        "product_name": "Apple iPhone Duo",
-        "image_url": "/images/yousee/apple_iphone_duo.webp",
-        "provider": "YouSee",
-        "type": "phone",
-        "data_gb": "",
-        "price_without_subscription": 17999,
-        "price_with_subscription": 15399,
-        "discount_on_product": 2600,
-        "min_cost_6_months": 17193,
-        "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-air",
@@ -287,25 +147,25 @@
         "type": "phone",
         "data_gb": "",
         "price_without_subscription": 10999,
-        "price_with_subscription": 6899,
-        "discount_on_product": 4100,
-        "min_cost_6_months": 8693,
-        "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "price_with_subscription": 6399,
+        "discount_on_product": 4600,
+        "min_cost_6_months": 7713,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
-        "link": "https://yousee.dk/shop/mobiltelefoner/oppo/find-x10-pro-max",
-        "product_name": "OPPO Find X10 Pro Max",
-        "image_url": "/images/yousee/oppo_find_x10_pro_max.webp",
+        "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-10a",
+        "product_name": "Google Pixel 10a",
+        "image_url": "/images/yousee/google_pixel_10a.webp",
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 13499,
-        "price_with_subscription": 8999,
-        "discount_on_product": 4500,
-        "min_cost_6_months": 10313,
+        "price_without_subscription": 5099,
+        "price_with_subscription": 2499,
+        "discount_on_product": 2600,
+        "min_cost_6_months": 3813,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/oppo/find-x10",
@@ -319,7 +179,105 @@
         "discount_on_product": 4000,
         "min_cost_6_months": 8313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-z-fold8",
+        "product_name": "Samsung Galaxy Z Fold8",
+        "image_url": "/images/yousee/samsung_galaxy_z_fold8.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 15999,
+        "price_with_subscription": 9999,
+        "discount_on_product": 6000,
+        "min_cost_6_months": 11313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-11",
+        "product_name": "Google Pixel 11",
+        "image_url": "/images/yousee/google_pixel_11.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 7799,
+        "price_with_subscription": 3499,
+        "discount_on_product": 4300,
+        "min_cost_6_months": 4813,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/oppo/find-x10-pro-max",
+        "product_name": "OPPO Find X10 Pro Max",
+        "image_url": "/images/yousee/oppo_find_x10_pro_max.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 13499,
+        "price_with_subscription": 7999,
+        "discount_on_product": 5500,
+        "min_cost_6_months": 9313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/signature-pantone",
+        "product_name": "Motorola Signature",
+        "image_url": "/images/yousee/motorola_signature.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 7999,
+        "price_with_subscription": 4499,
+        "discount_on_product": 3500,
+        "min_cost_6_months": 5813,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/motorola/signature-27",
+        "product_name": "Motorola Signature 27",
+        "image_url": "/images/yousee/motorola_signature_27.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 14499,
+        "price_with_subscription": 7999,
+        "discount_on_product": 6500,
+        "min_cost_6_months": 9313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/apple/iphone-duo",
+        "product_name": "Apple iPhone Duo",
+        "image_url": "/images/yousee/apple_iphone_duo.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 17999,
+        "price_with_subscription": 15399,
+        "discount_on_product": 2600,
+        "min_cost_6_months": 17193,
+        "subscription_price_monthly": 299,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17-pro",
+        "product_name": "Apple iPhone 17 Pro",
+        "image_url": "/images/yousee/apple_iphone_17_pro.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 9999,
+        "price_with_subscription": 7999,
+        "discount_on_product": 2000,
+        "min_cost_6_months": 9313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-16",
@@ -333,7 +291,7 @@
         "discount_on_product": 1700,
         "min_cost_6_months": 7593,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-17-pro-max",
@@ -347,7 +305,21 @@
         "discount_on_product": 2500,
         "min_cost_6_months": 10293,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s25-fe",
+        "product_name": "Samsung Galaxy S25 FE",
+        "image_url": "/images/yousee/samsung_galaxy_s25_fe.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 5999,
+        "price_with_subscription": 1499,
+        "discount_on_product": 4500,
+        "min_cost_6_months": 2813,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-z-fold7",
@@ -361,7 +333,7 @@
         "discount_on_product": 7500,
         "min_cost_6_months": 10793,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-15-pro-max",
@@ -370,12 +342,12 @@
         "provider": "YouSee",
         "type": "phone",
         "data_gb": "",
-        "price_without_subscription": 137999,
+        "price_without_subscription": 13799,
         "price_with_subscription": 4999,
-        "discount_on_product": 133000,
+        "discount_on_product": 8800,
         "min_cost_6_months": 6793,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-10-pro",
@@ -389,7 +361,7 @@
         "discount_on_product": 4800,
         "min_cost_6_months": 5593,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/google/pixel-9-pro-fold",
@@ -403,7 +375,7 @@
         "discount_on_product": 5200,
         "min_cost_6_months": 11393,
         "subscription_price_monthly": 299,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/mobiltelefoner/apple/apple-iphone-16e",
@@ -417,7 +389,35 @@
         "discount_on_product": 2000,
         "min_cost_6_months": 5313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-s26",
+        "product_name": "Samsung Galaxy S26",
+        "image_url": "/images/yousee/samsung_galaxy_s26.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 8799,
+        "price_with_subscription": 6199,
+        "discount_on_product": 2600,
+        "min_cost_6_months": 7513,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/mobiltelefoner/samsung/galaxy-z-fold8-ultra",
+        "product_name": "Samsung Galaxy Z Fold8 Ultra",
+        "image_url": "/images/yousee/samsung_galaxy_z_fold8_ultra.webp",
+        "provider": "YouSee",
+        "type": "phone",
+        "data_gb": "",
+        "price_without_subscription": 17499,
+        "price_with_subscription": 15499,
+        "discount_on_product": 2000,
+        "min_cost_6_months": 16813,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/tablets/samsung/galaxy-tab-a11plus-5g",
@@ -431,7 +431,7 @@
         "discount_on_product": 2300,
         "min_cost_6_months": 1613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/tablets/samsung/galaxy-tab-s11",
@@ -445,21 +445,7 @@
         "discount_on_product": 7000,
         "min_cost_6_months": 3313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/tablets/samsung/galaxy-tab-s12-ultra",
-        "product_name": "Samsung Galaxy Tab S12 Ultra 5G",
-        "image_url": "/images/yousee/samsung_galaxy_tab_s12_ultra_5g.webp",
-        "provider": "YouSee",
-        "type": "tablet",
-        "data_gb": "",
-        "price_without_subscription": 12999,
-        "price_with_subscription": 5999,
-        "discount_on_product": 7000,
-        "min_cost_6_months": 7313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/tablets/apple/ipad-11th-11",
@@ -473,7 +459,7 @@
         "discount_on_product": 1100,
         "min_cost_6_months": 5513,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/tablets/apple/ipad-11th-11-wifi",
@@ -487,7 +473,21 @@
         "discount_on_product": 1000,
         "min_cost_6_months": 4113,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/tablets/samsung/galaxy-tab-s12-ultra",
+        "product_name": "Samsung Galaxy Tab S12 Ultra 5G",
+        "image_url": "/images/yousee/samsung_galaxy_tab_s12_ultra_5g.webp",
+        "provider": "YouSee",
+        "type": "tablet",
+        "data_gb": "",
+        "price_without_subscription": 12999,
+        "price_with_subscription": 5999,
+        "discount_on_product": 7000,
+        "min_cost_6_months": 7313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/samsung/galaxy-watch9",
@@ -501,49 +501,7 @@
         "discount_on_product": 3000,
         "min_cost_6_months": 1613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/watches/samsung/galaxy-watch-ultra-2",
-        "product_name": "Samsung Galaxy Watch Ultra2",
-        "image_url": "/images/yousee/samsung_galaxy_watch_ultra2.webp",
-        "provider": "YouSee",
-        "type": "watch",
-        "data_gb": "",
-        "price_without_subscription": 5299,
-        "price_with_subscription": 999,
-        "discount_on_product": 4300,
-        "min_cost_6_months": 2313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/watches/apple/watch-12-gps-cellular",
-        "product_name": "Apple Watch Series 12 GPS + Cellular",
-        "image_url": "/images/yousee/apple_watch_series_12_gps___cellular.webp",
-        "provider": "YouSee",
-        "type": "watch",
-        "data_gb": "",
-        "price_without_subscription": 4849,
-        "price_with_subscription": 3799,
-        "discount_on_product": 1050,
-        "min_cost_6_months": 5113,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
-    },
-    {
-        "link": "https://yousee.dk/shop/watches/garmin/vivoactive-6-slate",
-        "product_name": "Garmin Vivoactive 6 Slate",
-        "image_url": "/images/yousee/garmin_vivoactive_6_slate.webp",
-        "provider": "YouSee",
-        "type": "watch",
-        "data_gb": "",
-        "price_without_subscription": 2329,
-        "price_with_subscription": 999,
-        "discount_on_product": 1330,
-        "min_cost_6_months": 2313,
-        "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/apple/watch-ultra-4-gps-cellular",
@@ -557,7 +515,35 @@
         "discount_on_product": 1700,
         "min_cost_6_months": 6613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/watches/garmin/vivoactive-6-slate",
+        "product_name": "Garmin Vivoactive 6 Slate",
+        "image_url": "/images/yousee/garmin_vivoactive_6_slate.webp",
+        "provider": "YouSee",
+        "type": "watch",
+        "data_gb": "",
+        "price_without_subscription": 2329,
+        "price_with_subscription": 999,
+        "discount_on_product": 1330,
+        "min_cost_6_months": 2313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/watches/apple/watch-12-gps-cellular",
+        "product_name": "Apple Watch Series 12 GPS + Cellular",
+        "image_url": "/images/yousee/apple_watch_series_12_gps___cellular.webp",
+        "provider": "YouSee",
+        "type": "watch",
+        "data_gb": "",
+        "price_without_subscription": 4849,
+        "price_with_subscription": 3799,
+        "discount_on_product": 1050,
+        "min_cost_6_months": 5113,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/google/fitbit-air",
@@ -571,7 +557,7 @@
         "discount_on_product": 798,
         "min_cost_6_months": 1315,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/google/pixel-watch-5",
@@ -585,7 +571,7 @@
         "discount_on_product": 1091,
         "min_cost_6_months": 4513,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/vivoactive-6-lunar-gold",
@@ -599,7 +585,7 @@
         "discount_on_product": 1330,
         "min_cost_6_months": 2313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/cirqa-smart-band",
@@ -613,7 +599,7 @@
         "discount_on_product": 960,
         "min_cost_6_months": 1913,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/fenix-9",
@@ -627,7 +613,7 @@
         "discount_on_product": 2600,
         "min_cost_6_months": 6513,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/fenix-9-pro-inreach",
@@ -641,7 +627,7 @@
         "discount_on_product": 2950,
         "min_cost_6_months": 7713,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-4-slate",
@@ -655,7 +641,7 @@
         "discount_on_product": 1600,
         "min_cost_6_months": 3613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-4-lunar-gold",
@@ -669,7 +655,7 @@
         "discount_on_product": 1600,
         "min_cost_6_months": 3613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-4-silver",
@@ -683,7 +669,7 @@
         "discount_on_product": 1600,
         "min_cost_6_months": 3613,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/fenix-8-silver",
@@ -697,7 +683,7 @@
         "discount_on_product": 2250,
         "min_cost_6_months": 5313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/fenix-8-slate-grey",
@@ -711,7 +697,7 @@
         "discount_on_product": 2250,
         "min_cost_6_months": 5313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-x1-moss",
@@ -725,7 +711,7 @@
         "discount_on_product": 1950,
         "min_cost_6_months": 4813,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-x1-slate",
@@ -739,7 +725,7 @@
         "discount_on_product": 1950,
         "min_cost_6_months": 4813,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/garmin/venu-x1-soft-gold",
@@ -753,7 +739,7 @@
         "discount_on_product": 1950,
         "min_cost_6_months": 4813,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/apple/apple-watch-se-3",
@@ -767,7 +753,7 @@
         "discount_on_product": 900,
         "min_cost_6_months": 2913,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/apple/apple-watch-s11",
@@ -781,7 +767,7 @@
         "discount_on_product": 1200,
         "min_cost_6_months": 4813,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/apple/apple-watch-ultra-3",
@@ -795,7 +781,21 @@
         "discount_on_product": 2000,
         "min_cost_6_months": 6313,
         "subscription_price_monthly": 219,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
+    },
+    {
+        "link": "https://yousee.dk/shop/watches/samsung/galaxy-watch-ultra-2",
+        "product_name": "Samsung Galaxy Watch Ultra2",
+        "image_url": "/images/yousee/samsung_galaxy_watch_ultra2.webp",
+        "provider": "YouSee",
+        "type": "watch",
+        "data_gb": "",
+        "price_without_subscription": 5299,
+        "price_with_subscription": 999,
+        "discount_on_product": 4300,
+        "min_cost_6_months": 2313,
+        "subscription_price_monthly": 219,
+        "saved_at": "27-12-2026-12:20"
     },
     {
         "link": "https://yousee.dk/shop/watches/tcl/tcl-kids-watch",
@@ -809,6 +809,6 @@
         "discount_on_product": 500,
         "min_cost_6_months": null,
         "subscription_price_monthly": null,
-        "saved_at": "26-12-2026-12:08"
+        "saved_at": "27-12-2026-12:20"
     }
 ]
