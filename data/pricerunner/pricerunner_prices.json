@@ -639,11 +639,6 @@
         "looked_up_at": "28-12-2026-15:10",
         "matcher_version": 11
     },
-    "Samsung Galaxy A36 5G 128GB": {
-        "market_price": 2699,
-        "looked_up_at": "28-12-2026-15:10",
-        "matcher_version": 11
-    },
     "Samsung Galaxy S25 128GB": {
         "market_price": 3944,
         "looked_up_at": "28-12-2026-15:10",
@@ -1256,117 +1251,112 @@
     },
     "iPad Pro 11 M5 Wi-Fi Cellular 256GB Space Black": {
         "market_price": 11776,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy Buds4 Pro Sort": {
         "market_price": 1389,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy Z Fold8": {
-        "market_price": 10929,
-        "looked_up_at": "27-12-2026-12:25",
-        "matcher_version": 11
-    },
-    "Wavell Junior Caribbean Blue": {
-        "market_price": null,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 10949,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "TCL Tab A1 128GB WiFi Space Blue": {
         "market_price": null,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy Tab S12 Ultra WiFi 256GB Gray": {
         "market_price": 10128,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "iPad 11 A16 Wi-Fi Cellular 128GB Silver": {
-        "market_price": 5404,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 5380,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "JBL Soundgear Clips Hvid": {
-        "market_price": 999,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 799,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "JBL Tune Buds 2 Hvid": {
         "market_price": 499,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "JBL Tune Flex 2 Sort": {
-        "market_price": 799,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 780,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Apple iPhone 17 256 GB Black": {
         "market_price": 7349,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "JBL Tune 660NC": {
         "market_price": 799,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "iPad Pro 11 M4 Wi-Fi Cellular 256GB Space Black": {
         "market_price": 10499,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy S25": {
-        "market_price": 3999,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 3944,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy Buds4 Hvid": {
-        "market_price": 903,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 882,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Google Pixel 11": {
-        "market_price": 5259,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 5199,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Samsung Galaxy S26 Ultra": {
-        "market_price": 7499,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 7999,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Wavell 3 Pro": {
-        "market_price": 719,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 948,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Apple AirPods 5 with Wireless Charging Case": {
         "market_price": null,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Apple AirPods Max 2 Midnight": {
         "market_price": 4058,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "iPad Air 11 M4 Wi-Fi Cellular 128GB Space Grey": {
-        "market_price": 7108,
-        "looked_up_at": "27-12-2026-12:25",
+        "market_price": 5957,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "iPad Air 13 M4 Wi-Fi Cellular 128GB Space Grey": {
         "market_price": 8499,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "iPad Pro 13 M5 Wi-Fi Cellular 256GB Space Black": {
         "market_price": 13999,
-        "looked_up_at": "27-12-2026-12:25",
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     },
     "Nokia 235 4G Black": {
@@ -1381,11 +1371,6 @@
     },
     "iPad 11 A16 Wi-Fi 128GB": {
         "market_price": 4446,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
-    "PanzerGlass iPhone 11 Pro Max ClearCase": {
-        "market_price": 79,
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
@@ -1429,18 +1414,8 @@
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
-    "PanzerGlass iPhone 13 Pro Max ClearCase sort": {
-        "market_price": 249,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
     "iDeal Unity Wallet iPhone 11 Pro  Woods": {
         "market_price": 49,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
-    "Samsung Galaxy S20 Clear Cover Transparent": {
-        "market_price": 79,
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
@@ -1511,11 +1486,6 @@
     },
     "Samsung Galaxy A17 5G 128GB": {
         "market_price": 1462,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
-    "eStuff Lightning Cable MFI 1,5 m. Steel": {
-        "market_price": 152,
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
@@ -1604,11 +1574,6 @@
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
-    "Apple iPhone SE Silicone Case Pink Sand": {
-        "market_price": 34,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
     "Lenovo Idea Tab WiFi 256GB": {
         "market_price": 2014,
         "looked_up_at": "29-12-2026-14:17",
@@ -1641,11 +1606,6 @@
     },
     "Samsung Galaxy Tab S12 Ultra 5G 256GB": {
         "market_price": 10022,
-        "looked_up_at": "29-12-2026-14:17",
-        "matcher_version": 11
-    },
-    "iDeal of SwedenFashion Case Samsung Galaxy S20 Plus Carrara Gold": {
-        "market_price": 49,
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
@@ -1769,9 +1729,49 @@
         "looked_up_at": "29-12-2026-14:17",
         "matcher_version": 11
     },
-    "Apple Magic Keyboard 11\" iPad Pro 2nd gen. / Air 11\"": {
+    "dbramante1928 Greenland Galaxy S22+ - Transparent": {
+        "market_price": 47,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "Samsung Galaxy S22+ Smart Clear View Cover - Sort": {
         "market_price": null,
-        "looked_up_at": "29-12-2026-14:17",
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "Samsung Galaxy S22+ Silikone Cover - Sort": {
+        "market_price": 219,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "Sonos Era 100": {
+        "market_price": 1399,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "Samsung Galaxy S22 Clear Cover": {
+        "market_price": 79,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "iDeal Unity Wallet iPhone 12 Mini Woods": {
+        "market_price": 49,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "eSTUFF USB-CA kabel 2m hvid": {
+        "market_price": 69,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "Wavell 4 Plus": {
+        "market_price": 595,
+        "looked_up_at": "30-12-2026-13:28",
+        "matcher_version": 11
+    },
+    "dbramante1928 Greenland iPhone SE/8/7 - Transparent": {
+        "market_price": null,
+        "looked_up_at": "30-12-2026-13:28",
         "matcher_version": 11
     }
 }
