@@ -1,353 +1,5 @@
 [
     {
-        "link": "https://shop.norlys.dk/shop/apple/apple-iphone-18-pro-max/#/burgundy/256-gb/1",
-        "product_name": "Apple iPhone 18 Pro Max 256GB Burgundy",
-        "image_url": "/images/norlys/apple_iphone_18_pro_max_256gb_burgundy.webp",
-        "type": "phone",
-        "price_without_subscription": 12299,
-        "price_with_subscription": 9999,
-        "discount_on_product": 2300,
-        "min_cost_6_months": 11283,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-iphone-17/#/black/256-gb/1",
-        "product_name": "Apple iPhone 17 256 GB Black",
-        "image_url": "/images/norlys/apple_iphone_17_256_gb_black.webp",
-        "type": "phone",
-        "price_without_subscription": 8499,
-        "price_with_subscription": 6799,
-        "discount_on_product": 1700,
-        "min_cost_6_months": 8083,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/samsung/samsung-galaxy-s25-fe/#/black/128-gb/1",
-        "product_name": "Samsung Galaxy S25 FE 128GB Black",
-        "image_url": "/images/norlys/samsung_galaxy_s25_fe_128gb_black.webp",
-        "type": "phone",
-        "price_without_subscription": 5999,
-        "price_with_subscription": 2499,
-        "discount_on_product": 3500,
-        "min_cost_6_months": 3783,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/samsung/samsung-galaxy-s26-ultra/#/black/256-gb/1",
-        "product_name": "Samsung Galaxy S26 Ultra 256GB Black",
-        "image_url": "/images/norlys/samsung_galaxy_s26_ultra_256gb_black.webp",
-        "type": "phone",
-        "price_without_subscription": 12299,
-        "price_with_subscription": 5499,
-        "discount_on_product": 6800,
-        "min_cost_6_months": 6783,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/google/google-pixel-10a/#/obsidian/128-gb/1",
-        "product_name": "Google Pixel 10a 128GB Obsidian",
-        "image_url": "/images/norlys/google_pixel_10a_128gb_obsidian.webp",
-        "type": "phone",
-        "price_without_subscription": 5099,
-        "price_with_subscription": 2399,
-        "discount_on_product": 2700,
-        "min_cost_6_months": 3683,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/google/google-pixel-10/#/obsidian/128-gb/1",
-        "product_name": "Google Pixel 10 128GB Obsidian",
-        "image_url": "/images/norlys/google_pixel_10_128gb_obsidian.webp",
-        "type": "phone",
-        "price_without_subscription": 6999,
-        "price_with_subscription": 3399,
-        "discount_on_product": 3600,
-        "min_cost_6_months": 4683,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/google/google-pixel-10-pro/#/obsidian/128-gb/1",
-        "product_name": "Google Pixel 10 Pro 128GB Obsidian",
-        "image_url": "/images/norlys/google_pixel_10_pro_128gb_obsidian.webp",
-        "type": "phone",
-        "price_without_subscription": 8599,
-        "price_with_subscription": 4799,
-        "discount_on_product": 3800,
-        "min_cost_6_months": 6083,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/google/google-pixel-10-pro-xl-5g/#/moonstone/256-gb/1",
-        "product_name": "Google Pixel 10 Pro XL 256GB Moonstone",
-        "image_url": "/images/norlys/google_pixel_10_pro_xl_256gb_moonstone.webp",
-        "type": "phone",
-        "price_without_subscription": 10499,
-        "price_with_subscription": 6199,
-        "discount_on_product": 4300,
-        "min_cost_6_months": 7483,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-air-11-2026-wifi--cellular/#/space-grey/128-gb/1",
-        "product_name": "iPad Air 11 M4 Wi-Fi Cellular 128GB Space Grey",
-        "image_url": "/images/norlys/ipad_air_11_m4_wi_fi_cellular_128gb_space_grey.webp",
-        "type": "tablet",
-        "price_without_subscription": 8299,
-        "price_with_subscription": 6799,
-        "discount_on_product": 1500,
-        "min_cost_6_months": 8083,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-air-13-2026-wifi--cellular/#/space-grey/128-gb/1",
-        "product_name": "iPad Air 13 M4 Wi-Fi Cellular 128GB Space Grey",
-        "image_url": "/images/norlys/ipad_air_13_m4_wi_fi_cellular_128gb_space_grey.webp",
-        "type": "tablet",
-        "price_without_subscription": 9999,
-        "price_with_subscription": 8199,
-        "discount_on_product": 1800,
-        "min_cost_6_months": 9483,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-pro-13-2025-med-abonnement/#/space-black/256-gb/1",
-        "product_name": "iPad Pro 13 M5 Wi-Fi Cellular 256GB Space Black",
-        "image_url": "/images/norlys/ipad_pro_13_m5_wi_fi_cellular_256gb_space_black.webp",
-        "type": "tablet",
-        "price_without_subscription": 15499,
-        "price_with_subscription": 12999,
-        "discount_on_product": 2500,
-        "min_cost_6_months": 14283,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-pro-11-2025-med-abonnement/#/space-black/256-gb/1",
-        "product_name": "iPad Pro 11 M5 Wi-Fi Cellular 256GB Space Black",
-        "image_url": "/images/norlys/ipad_pro_11_m5_wi_fi_cellular_256gb_space_black.webp",
-        "type": "tablet",
-        "price_without_subscription": 12499,
-        "price_with_subscription": 10499,
-        "discount_on_product": 2000,
-        "min_cost_6_months": 11783,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-11-a16-2025/#/silver/128-gb/1",
-        "product_name": "iPad 11 A16 Wi-Fi Cellular 128GB Silver",
-        "image_url": "/images/norlys/ipad_11_a16_wi_fi_cellular_128gb_silver.webp",
-        "type": "tablet",
-        "price_without_subscription": 5499,
-        "price_with_subscription": 4199,
-        "discount_on_product": 1300,
-        "min_cost_6_months": 5483,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-ipad-pro-11-2024/#/space-black/256-gb/1",
-        "product_name": "iPad Pro 11 M4 Wi-Fi Cellular 256GB Space Black",
-        "image_url": "/images/norlys/ipad_pro_11_m4_wi_fi_cellular_256gb_space_black.webp",
-        "type": "tablet",
-        "price_without_subscription": 10999,
-        "price_with_subscription": 9299,
-        "discount_on_product": 1700,
-        "min_cost_6_months": 10583,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/samsung-galaxy-tab-s12-ultra-wifi-med-abonnement/#/gray/256-gb/1",
-        "product_name": "Samsung Galaxy Tab S12 Ultra WiFi 256GB Gray",
-        "image_url": "/images/norlys/samsung_galaxy_tab_s12_ultra_wifi_256gb_gray.webp",
-        "type": "tablet",
-        "price_without_subscription": 11499,
-        "price_with_subscription": 5999,
-        "discount_on_product": 5500,
-        "min_cost_6_months": 7283,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/tcl-tab-a1-128gb-wifi-space-blue-med-abonnement/#/space-blue/1",
-        "product_name": "TCL Tab A1 128GB WiFi Space Blue",
-        "image_url": "/images/norlys/tcl_tab_a1_128gb_wifi_space_blue.webp",
-        "type": "tablet",
-        "price_without_subscription": 1999,
-        "price_with_subscription": 499,
-        "discount_on_product": 1500,
-        "min_cost_6_months": 1783,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-tune-660nc-med-abonnement/#/sort/1",
-        "product_name": "JBL Tune 660NC",
-        "image_url": "/images/norlys/jbl_tune_660nc.webp",
-        "type": "audio",
-        "price_without_subscription": 799,
-        "price_with_subscription": 1,
-        "discount_on_product": 798,
-        "min_cost_6_months": 1285,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-soundgear-clips-med-abonnement/#/hvid/1",
-        "product_name": "JBL Soundgear Clips Hvid",
-        "image_url": "/images/norlys/jbl_soundgear_clips_hvid.webp",
-        "type": "audio",
-        "price_without_subscription": 999,
-        "price_with_subscription": 199,
-        "discount_on_product": 800,
-        "min_cost_6_months": 1483,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/apple-airpods-pro-3-med-abonnement/#/hvid/1",
-        "product_name": "Apple AirPods Pro 3",
-        "image_url": "/images/norlys/apple_airpods_pro_3.webp",
-        "type": "audio",
-        "price_without_subscription": 1999,
-        "price_with_subscription": 999,
-        "discount_on_product": 1000,
-        "min_cost_6_months": 2283,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/apple-airpods-5-med-abonnement/#/white/1",
-        "product_name": "Apple AirPods 5",
-        "image_url": "/images/norlys/apple_airpods_5.webp",
-        "type": "audio",
-        "price_without_subscription": 1099,
-        "price_with_subscription": 299,
-        "discount_on_product": 800,
-        "min_cost_6_months": 1583,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/apple-airpods-5-with-wireless-charging-case-med-abonnement/#/white/1",
-        "product_name": "Apple AirPods 5 with Wireless Charging Case",
-        "image_url": "/images/norlys/apple_airpods_5_with_wireless_charging_case.webp",
-        "type": "audio",
-        "price_without_subscription": 1299,
-        "price_with_subscription": 399,
-        "discount_on_product": 900,
-        "min_cost_6_months": 1683,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/wavell-3-pro-med-abonnement-bee63477/#/sort/1",
-        "product_name": "Wavell 3 Pro",
-        "image_url": "/images/norlys/wavell_3_pro.webp",
-        "type": "audio",
-        "price_without_subscription": 899,
-        "price_with_subscription": 99,
-        "discount_on_product": 800,
-        "min_cost_6_months": 1383,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/samsung-galaxy-buds4-pro-med-abonnement/#/black/1",
-        "product_name": "Samsung Galaxy Buds4 Pro Sort",
-        "image_url": "/images/norlys/samsung_galaxy_buds4_pro_sort.webp",
-        "type": "audio",
-        "price_without_subscription": 1899,
-        "price_with_subscription": 399,
-        "discount_on_product": 1500,
-        "min_cost_6_months": 1683,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/samsung-galaxy-buds4-med-abonnement/#/white/1",
-        "product_name": "Samsung Galaxy Buds4 Hvid",
-        "image_url": "/images/norlys/samsung_galaxy_buds4_hvid.webp",
-        "type": "audio",
-        "price_without_subscription": 1299,
-        "price_with_subscription": 499,
-        "discount_on_product": 800,
-        "min_cost_6_months": 1783,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/apple/apple-airpods-max-2-med-abonnement/#/midnight/1",
-        "product_name": "Apple AirPods Max 2 Midnight",
-        "image_url": "/images/norlys/apple_airpods_max_2_midnight.webp",
-        "type": "audio",
-        "price_without_subscription": 4599,
-        "price_with_subscription": 2999,
-        "discount_on_product": 1600,
-        "min_cost_6_months": 4283,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/wavell-4-plus-med-abonnement-4218450f/#/sort/1",
-        "product_name": "Wavell 4 Plus",
-        "image_url": "/images/norlys/wavell_4_plus.webp",
-        "type": "audio",
-        "price_without_subscription": 599,
-        "price_with_subscription": 1,
-        "discount_on_product": 598,
-        "min_cost_6_months": 1285,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-tune-buds-2-med-abonnement/#/hvid/1",
-        "product_name": "JBL Tune Buds 2 Hvid",
-        "image_url": "/images/norlys/jbl_tune_buds_2_hvid.webp",
-        "type": "audio",
-        "price_without_subscription": 799,
-        "price_with_subscription": 1,
-        "discount_on_product": 798,
-        "min_cost_6_months": 1285,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-tune-flex-2-med-abonnement/#/sort/1",
-        "product_name": "JBL Tune Flex 2 Sort",
-        "image_url": "/images/norlys/jbl_tune_flex_2_sort.webp",
-        "type": "audio",
-        "price_without_subscription": 599,
-        "price_with_subscription": 99,
-        "discount_on_product": 500,
-        "min_cost_6_months": 1383,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
-        "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-tune-770nc-med-abonnement/#/sort/1",
-        "product_name": "JBL Tune 770NC Sort",
-        "image_url": "/images/norlys/jbl_tune_770nc_sort.webp",
-        "type": "audio",
-        "price_without_subscription": 799,
-        "price_with_subscription": 99,
-        "discount_on_product": 700,
-        "min_cost_6_months": 1383,
-        "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
-    },
-    {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-partybox-stage-320-med-abonnement-89c6eb40/#/sort/1",
         "product_name": "JBL Partybox Stage 320",
         "image_url": "/images/norlys/jbl_partybox_stage_320.webp",
@@ -357,7 +9,7 @@
         "discount_on_product": 3000,
         "min_cost_6_months": 2783,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-flip-essential-3-se-med-abonnement/#/sort/1",
@@ -369,7 +21,7 @@
         "discount_on_product": 998,
         "min_cost_6_months": 1285,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/harman-kardon-onyx-studio-9-med-abonnement/#/grå/1",
@@ -381,7 +33,7 @@
         "discount_on_product": 1400,
         "min_cost_6_months": 1383,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-flip-7-med-abonnement/#/sort/1",
@@ -393,7 +45,7 @@
         "discount_on_product": 1000,
         "min_cost_6_months": 1483,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/harman-kardon-luna---med-abonnement/#/grå/1",
@@ -405,7 +57,7 @@
         "discount_on_product": 600,
         "min_cost_6_months": 1483,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/sonos-roam-2-med-abonnement/#/sort/1",
@@ -417,7 +69,7 @@
         "discount_on_product": 900,
         "min_cost_6_months": 1883,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-boombox3-med-abonnement/#/sort/1",
@@ -429,7 +81,7 @@
         "discount_on_product": 2400,
         "min_cost_6_months": 2083,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/jbl-partybox-club-120-med-abonnement-652e400c/#/sort/1",
@@ -441,7 +93,7 @@
         "discount_on_product": 1800,
         "min_cost_6_months": 2483,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/sonos-era-100-sl-med-abonnement/#/hvid/1",
@@ -453,7 +105,7 @@
         "discount_on_product": 600,
         "min_cost_6_months": 2183,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     },
     {
         "link": "https://shop.norlys.dk/shop/tilbehor-med-abonnement/sonos-era-100-sl-hvid-med-abonnement/#/hvid/1",
@@ -465,6 +117,6 @@
         "discount_on_product": 1100,
         "min_cost_6_months": 2083,
         "subscription_price_monthly": 214,
-        "saved_at": "30-12-2026-13:25"
+        "saved_at": "31-12-2026-13:43"
     }
 ]
